@@ -8,7 +8,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install numpy pytest
+      - run: python -m pip install "numpy==2.4.4" pytest
       - run: python -m pytest tests -q
       - name: regenerate certificate and diff against pinned
         run: |
