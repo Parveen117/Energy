@@ -1,0 +1,339 @@
+{
+  "schema_version": 1,
+  "repository": "Parveen117/Energy",
+  "recorded_at_utc": "2026-10-26T14:24:22.218045+00:00",
+  "scope": "Default-branch content immediately before the 2026-10-26 provenance update.",
+  "baseline_branch": "main",
+  "baseline_commit": "59f7d96fff4d52520eb9fb3de74a2b7f78a0e370",
+  "baseline_tree": "a4ca392b68d73096aa211e1659b5cbc117c17613",
+  "baseline_commit_url": "https://github.com/Parveen117/Energy/commit/59f7d96fff4d52520eb9fb3de74a2b7f78a0e370",
+  "git_object_hash_algorithm": "sha1",
+  "content_hash_algorithm": "sha256",
+  "limits": [
+    "Git timestamps are metadata, not independent trusted timestamps.",
+    "This manifest excludes its own later provenance update.",
+    "A prior DOI covers its archived version, not later commits.",
+    "Hashes establish content identity, not scientific validity, authorship adjudication, or legal priority."
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/ci.yml",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "cad7704bb57ffc23d16776c269f90d36509a4213",
+      "size_bytes": 689,
+      "sha256": "2d5a5f44b993438a5c112d0d6c28d9e37669c9b40d744b22ce1adaf0ae10d63f"
+    },
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "a35f2095e5886e7ec57ef1f95f37da96ad3abcff",
+      "size_bytes": 99,
+      "sha256": "7d75b7d4e640d0422a8a5b283a812bc69dffb316582c0d9f20db08cfaca3680d"
+    },
+    {
+      "path": "AUDIT_CROSS_REPO.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "82022730f789914f40384b015429a751e04bb1b1",
+      "size_bytes": 4348,
+      "sha256": "6a29b1a4771037f4fd8c5f5d33e6083eed2501d1651d2fa5b0dca28d377480c7"
+    },
+    {
+      "path": "DEVELOPER_EXPOSURE_LEDGER.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7cb5aeb68078dd170625bf7facff92d75e743acc",
+      "size_bytes": 1452,
+      "sha256": "309e5e63fed0d1123ee60e16e65f22505650506f67babec840e6ad78741b139e"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "1addb0a922091b6e00515112f7cc57917c2fb846",
+      "size_bytes": 13845,
+      "sha256": "1a5a6e39236722e55bbbd70fa94a63094c5c98636d3c80bf536eb978247e8bfe"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/E01_EXP2_PREREGISTRATION.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "4864fe5ee070f2e6903cd2303b32066696c065fe",
+      "size_bytes": 1856,
+      "sha256": "587da3ea6ae423aa8670a016da1c29c4d3d963c31fafc2adbf9cee52f089971e"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/E01_EXP3_PREREGISTRATION.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "5c8c68a55c1470edb2e867f8b83366838ef1b332",
+      "size_bytes": 2641,
+      "sha256": "94cf05c235467effbb90fc967a992ec3dcf63c294685b7008810ad9508881e45"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/E01_EXP4_PREREGISTRATION.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "db21c459f2d580237bf0e5ebe1e3e4ba143820d1",
+      "size_bytes": 1771,
+      "sha256": "10d8310198729b9c43ec5b6364a3502e0727ef3976124a219b91a94bc276159c"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/E01_EXP5_PREREGISTRATION.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "81943e2fc17a48e50a996144d789835aa8420305",
+      "size_bytes": 1171,
+      "sha256": "788a8dd0ee5edcaf552c80f075916f25e0af7c7e66a7a731d65d94994ebcca07"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/E01_EXP_PREREGISTRATION.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "794d0a457900dc45af1dab3975501efb1dd20f7d",
+      "size_bytes": 3361,
+      "sha256": "a0aa561f1fe891d0b82ff5407a6a5e3392879e9899eaf84d1c6a9cf46dc1bfa4"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/e01_core.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "617af28ef91597ee1f379ee89c3697e7ff42ed72",
+      "size_bytes": 7149,
+      "sha256": "b13ce246845eebcf94f4bf9b052fd8de721cce9da4b77900c41cf376859d762e"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7aef61c9df22afdcf122e829f3e9eab43c44e939",
+      "size_bytes": 6654,
+      "sha256": "bed962a4528901ff7f2ad0e2c44db70e2cdcd9723cc03494cde56fdc7ef35c04"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "5ac68910e8e019f1ed54847e55b1211c8c275729",
+      "size_bytes": 6627,
+      "sha256": "c918bf2de9faaae0f52b52b1d3402fa102281764bf1efc7d48f0873fe1352556"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp2.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "e439b693705ec678f0152eb6f676f9706b1b4ffd",
+      "size_bytes": 4776,
+      "sha256": "2ef06562f5cf96bd6e85bc84d9689a7c95004f4e979db103b82af67cfaa7665a"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp3.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "8f08b1051c61fdaccc706d7243d4e22c4541535c",
+      "size_bytes": 6673,
+      "sha256": "0a1b53a5b0c566ea18fdc692181b5555f44b98dd7d06732c68fb9a1ad9889ad1"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp4.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "53081dd5c271630bc988a6a956c301126e41cec8",
+      "size_bytes": 10091,
+      "sha256": "cca9f0a84616245c9ff402a73f5dd1e171d80058b697eac5e49ef42d7421c708"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp5.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "ba83f7546e6dd2c00472c956a53a38899a2f603f",
+      "size_bytes": 4270,
+      "sha256": "477dbd089055e44672d8a85d856fccb2c225372a7a8dd614f3c0d3e804e5eda5"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp_full.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "ea0c0b370568d02042c2bc0f9f1491ddb6e215f2",
+      "size_bytes": 9798,
+      "sha256": "245fc69b16e617926cef3757a53608aa051a8e3c1f40a63d746d2aba6fc2e783"
+    },
+    {
+      "path": "campaigns/E01_CELL_CHART_AUDIT/run_e01_exp_reduced.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "6ee6265b0803cb05f91eacc32856ee9dcf94d34d",
+      "size_bytes": 8512,
+      "sha256": "4f31ebf768ff24947e4aa267990f07dc65d19fc8eaf81f79e6402d8eb1a1c4b8"
+    },
+    {
+      "path": "data/MANIFEST.sha256",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "15ad9424b1be1700099ca8043def699ba5fde331",
+      "size_bytes": 2370,
+      "sha256": "16ef064ff27350ba232764d74a055da15a515afe8ac3797205223c882515b1d8"
+    },
+    {
+      "path": "data/README.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "0f7a52d4752c2642c572104586234662193f90e8",
+      "size_bytes": 1573,
+      "sha256": "dcb4e35c8505109200f67f9e2ef98f81eb3a4882c7255f4f9aa8e7a50d7f3862"
+    },
+    {
+      "path": "evaluator/EVALUATOR_INSTRUCTIONS.md",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7a3c4df8646a9e6f23d1f6730097787f0c1f5db9",
+      "size_bytes": 1929,
+      "sha256": "ce420f1f12ec60e457e9f60c6c94693e88cee1af55642682c8b0677964449bfd"
+    },
+    {
+      "path": "evaluator/run_evaluation.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "5dfb0969e6e68c289df5251e585d2357886e6d65",
+      "size_bytes": 5653,
+      "sha256": "2d3ec03474d11e4f375e83ebc001b1758e9a6213131f08b64e379907af391fd1"
+    },
+    {
+      "path": "results/CANONICAL_ROOT.txt",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "cf6fef765a11903280a14a88912cd49fc256b288",
+      "size_bytes": 65,
+      "sha256": "8b897fb742b8a6947e635bd271a4442f0961fd4bbf73a8670f9fc0525503e04c"
+    },
+    {
+      "path": "results/E01_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "dafe16e5bd69eeb6bef85378530df832abd78b30",
+      "size_bytes": 3053,
+      "sha256": "c1c38ebe9975b319c24f1641fb6af0d838ba9bd4393d5c7ef1f7f34afa519930"
+    },
+    {
+      "path": "results/E01_EXP2_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "03354dc687563ac93039534c05c135b092ff28ca",
+      "size_bytes": 2607,
+      "sha256": "ccc80a9e8a2ecc90f9755da75d20a5a3922bb0782a94e084aec38296ce89a812"
+    },
+    {
+      "path": "results/E01_EXP3_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "1bda2ca7b50113247ab854fb063f48631064ae69",
+      "size_bytes": 3134,
+      "sha256": "230a25d88d8b55ecfaf43be5c260fd40a3867537931fd7039a84c3e32bac9c55"
+    },
+    {
+      "path": "results/E01_EXP4_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "a840fa6e52f6600ea79e17ce68d2a475c4cc0570",
+      "size_bytes": 947,
+      "sha256": "c8dac516424aafe77cbb52c7f8f8a71705d239f9d6f3e926b8504eb6aecd8a50"
+    },
+    {
+      "path": "results/E01_EXP5_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "2b2581ababb8586976950fbb1fa753695e7e787b",
+      "size_bytes": 885,
+      "sha256": "e8408fe5518c9c77dae80d6b3c04d1a563700e10c36f658c0b158087eb683b8a"
+    },
+    {
+      "path": "results/E01_EXP_FULL_ST_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "7b1df4a71e63cb8fa77c45de18546fd18c1a1cbe",
+      "size_bytes": 1183,
+      "sha256": "c7f2afc43ef80034746f05021c2cbd149455ce646206897b9044180851382884"
+    },
+    {
+      "path": "results/E01_EXP_REDUCED_CERTIFICATE.json",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "a3a559b2c8641d0b5bf1fc7c2eba303252f8999a",
+      "size_bytes": 3053,
+      "sha256": "19a6c137af8f12e114b04ddb80bfc309d05b4c8c4fcede5b88ddb1a72450eff9"
+    },
+    {
+      "path": "scripts/verify_certificates.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "2fdcd6841f4daccf8d1b108ba04f08eae75e8286",
+      "size_bytes": 1905,
+      "sha256": "97ce5c44e24fbec1e640fed830002818eebc8b37d9bbf54eeda9d567c30c3d42"
+    },
+    {
+      "path": "tests/test_e01.py",
+      "mode": "100644",
+      "git_object_type": "blob",
+      "git_object_sha1": "2f8d73a7f75d92380fb56878242c4442f2cacb1f",
+      "size_bytes": 2879,
+      "sha256": "b608b47eff2e33d4f461b662d5c5f73bf0608b0df92b1c538cb65e567a1789c2"
+    }
+  ],
+  "published_releases": [
+    {
+      "tag": "raw-data-v1",
+      "published_at": "2026-08-28T09:25:30Z",
+      "url": "https://github.com/Parveen117/Energy/releases/tag/raw-data-v1",
+      "immutable": false,
+      "tag_object": {
+        "sha": "c270a5d3b8e77a710e0286ff93eb75378d69b6f8",
+        "type": "commit",
+        "url": "https://api.github.com/repos/Parveen117/Energy/git/commits/c270a5d3b8e77a710e0286ff93eb75378d69b6f8"
+      }
+    },
+    {
+      "tag": "v1.1",
+      "published_at": "2026-08-28T11:29:45Z",
+      "url": "https://github.com/Parveen117/Energy/releases/tag/v1.1",
+      "immutable": false,
+      "tag_object": {
+        "sha": "6faff197bdc952cee24314806d72e8b87c9005c1",
+        "type": "commit",
+        "url": "https://api.github.com/repos/Parveen117/Energy/git/commits/6faff197bdc952cee24314806d72e8b87c9005c1"
+      }
+    }
+  ],
+  "zenodo_archive": {
+    "repository": "Parveen117/Energy",
+    "record_id": 22143520,
+    "doi": "10.5281/zenodo.22143520",
+    "concept_doi": "10.5281/zenodo.22143519",
+    "version": "v1.1",
+    "record_created_at": "2026-08-28T11:29:49.789773+00:00",
+    "record_modified_at": "2026-08-28T11:34:12.812347+00:00",
+    "metadata_license": null,
+    "record_url": "https://zenodo.org/records/22143520",
+    "metadata_url": "https://zenodo.org/api/records/22143520",
+    "archive_files": [
+      {
+        "filename": "Parveen117/Energy-v1.1.zip",
+        "size_bytes": 64951,
+        "download_url": "https://zenodo.org/api/records/22143520/files/Parveen117/Energy-v1.1.zip/content",
+        "zenodo_checksum": "md5:7db7b516297e15cacb7c05f85975110a",
+        "sha256": "7b64a12dfb6286615026e997d8d3ee5b45973070828b8bf2d2bf1d3f790cab0a",
+        "git_blob_comparison": {
+          "matched": true,
+          "files_checked": 33,
+          "missing": [],
+          "extra": [],
+          "changed": []
+        }
+      }
+    ],
+    "verification_time": "2026-10-26T14:21:12.546444+00:00",
+    "release_commit": "6faff197bdc952cee24314806d72e8b87c9005c1",
+    "status": "verified"
+  }
+}
